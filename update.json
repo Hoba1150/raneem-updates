@@ -1,11 +1,11 @@
 {
-    "latestVersionCode":  23,
-    "minSupportedVersionCode":  23,
-    "versionName":  "1.6.0",
-    "apkUrl":  "https://github.com/Hoba1150/raneem-updates/releases/download/v1.6.0-b23/raneem-v1.6.0-b23.apk",
-    "releaseNotesAr":  "تحديث Raneem v1.6.0 (بناء 23):\n• إصلاح جذري لبحث الكلمات (فصل ذكي بين المغني والأغنية + تنظيف التشكيل والكلمات الدعائية + خانة بحث يدوي + مهلة 14 ثانية).\n• إصلاح مفتاح Gemini AI (علامة «محفوظ ✓» + زرار «اختبار» + عرض السبب الحقيقي لأي خطأ + دعم gemini-2.0-flash احتياطي).\n• أنيميشن سلس للتبويبات والـ MiniPlayer وتغيير غلاف وعنوان الأغنية (أسلوب Apple Music).\n• فتح شاشة «شغال دلوقتي» مباشرة عند الضغط على إشعار الخلفية أو شاشة القفل، واستمرار التشغيل في الخلفية بأمان.\n• يشمل كل تحسينات v1.5.0 (إصلاح البلوتوث + تحميل متوازي 6× + لوجو R + 4 ثيمات + 3 أشكال قوائم + عنوان «الصوت»).",
-    "releaseNotesEn":  "Raneem v1.6.0 (build 23):\n- Fixed lyrics search (Artist - Title split, Arabic diacritic cleanup, manual query box, 14s timeout).\n- Fixed Gemini AI settings (Saved badge, Test Key button, exact error reporting, model fallback).\n- Smooth Apple-style animations for tabs, tab bar, MiniPlayer, and track transitions.\n- Notification/lock-screen tap deep-links straight to Now Playing; safer background playback.\n- Includes all v1.5.0 improvements (BT chop fix, 6x parallel updater, Nano Banana R logo, 4 themes, 3 list styles).",
-    "force":  true,
-    "sha256":  "319923bd362412962c518ec36d59fd2273e2dafbeabcc949613992c1ce2b033d",
-    "fileSizeBytes":  29409602
+  "latestVersionCode": 26,
+  "minSupportedVersionCode": 26,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/Hoba1150/raneem-updates/releases/download/v1.7.0-b26/raneem-v1.7.0-b26.apk",
+  "releaseNotesAr": "تحديث Raneem 1.7.0 (بناء 26): Fix RepeatMode alias and albumArtUri smart cast in NowPlayingScreen",
+  "releaseNotesEn": "Raneem 1.7.0 (build 26): Fix RepeatMode alias and albumArtUri smart cast in NowPlayingScreen",
+  "force": true,
+  "sha256": "0e681b06c3f5399479859219581e76c27eb673be5e84dd4ebc33ee7facc5362b",
+  "fileSizeBytes": 30296640
 }
