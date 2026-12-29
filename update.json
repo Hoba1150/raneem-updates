@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 28,
-  "minSupportedVersionCode": 28,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/Hoba1150/raneem-updates/releases/download/v1.8.0-b28/raneem-v1.8.0-b28.apk",
-  "releaseNotesAr": "تحديث Raneem 1.8.0 (بناء 28): v1.8.0: Dynamic MP3 color across all NowPlaying controls, centered RANEEM + lower NowPlaying label, inline synced lyrics swap in artwork slot, slower silky close, clean collapsible iOS Settings + fix invisible black text (bodySmall/labelLarge), live Gemini model auto-discovery",
-  "releaseNotesEn": "Raneem 1.8.0 (build 28): v1.8.0: Dynamic MP3 color across all NowPlaying controls, centered RANEEM + lower NowPlaying label, inline synced lyrics swap in artwork slot, slower silky close, clean collapsible iOS Settings + fix invisible black text (bodySmall/labelLarge), live Gemini model auto-discovery",
+  "latestVersionCode": 30,
+  "minSupportedVersionCode": 30,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/Hoba1150/raneem-updates/releases/download/v1.9.0-b30/raneem-v1.9.0-b30.apk",
+  "releaseNotesAr": "تحديث Raneem 1.9.0 (بناء 30): v1.9.0: Remove Gemini AI & API key completely (keep free LRCLIB lyrics), fix Play Next & shuffle order, vivid 4-mode animated backdrops, MediaMetadataRetriever MP3 cover colors, 12 themes, 6 list styles (incl. Grid & Timeline), 6 Now Playing styles (incl. Cassette & Split Lyrics)",
+  "releaseNotesEn": "Raneem 1.9.0 (build 30): v1.9.0: Remove Gemini AI & API key completely (keep free LRCLIB lyrics), fix Play Next & shuffle order, vivid 4-mode animated backdrops, MediaMetadataRetriever MP3 cover colors, 12 themes, 6 list styles (incl. Grid & Timeline), 6 Now Playing styles (incl. Cassette & Split Lyrics)",
   "force": true,
-  "sha256": "f25986f1139ec521f3bb844812792ab5ea8a8668f0aca2cd1d12a4111b59918b",
-  "fileSizeBytes": 30313024
+  "sha256": "231666e792d2c43c2602725ffe753477a215256c9e2fd1bfd158df93fb59c0d2",
+  "fileSizeBytes": 30329408
 }
