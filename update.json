@@ -1,11 +1,11 @@
 {
-    "latestVersionCode":  20,
-    "minSupportedVersionCode":  20,
-    "versionName":  "1.4.0",
-    "apkUrl":  "https://github.com/Hoba1150/raneem-updates/releases/download/v1.4.0-b20/raneem-v1.4.0-b20.apk",
-    "releaseNotesAr":  "تحديث Raneem v1.4.0 (بناء 20):\n• حذف الميكسر بالكامل لتبسيط التطبيق وتقليل الاستهلاك.\n• إصلاح التقطيع واللاج على AirPods والبلوتوث (buffer أكبر + prebuffer + تحسين Reverb).\n• إصلاح تشغيل الأغنية التالية لما يكون التكرار مقفول.\n• إصلاح تصنيف القرآن (منع الأغاني زي كريم كريستيانو من الدخول مع القرآن + إعادة فحص تلقائي).\n• واجهة زجاجية iOS 27 مع إصلاح تقطيع العناوين العربية فوق زي (الصوت).\n• تسريع التحديث الإجباري وعرض حجم التحديث وسرعة التحميل.\n• مميزات Gemini AI (كلمات أغاني + نبذة + تحقق من التصنيف + بحث ذكي) عبر مفتاحك في الإعدادات.",
-    "releaseNotesEn":  "Raneem v1.4.0 (build 20):\n- Completely removed Mixer code and tab for a cleaner 4-tab layout.\n- Fixed AirPods / Bluetooth audio lag and stutter (deep buffer, prebuffer, Reverb RT60 opt).\n- Fixed Repeat OFF auto-advancing to the next track.\n- Fixed Quran misclassification (MetadataClassifier v3 + auto-rescan; user locks preserved).\n- iOS 27 liquid-glass UI and single-line Arabic headers.\n- Faster updater (64 KB streaming) showing exact download size and live speed.\n- Optional Gemini AI features (lyrics fallback, track info, category verify, smart search) via user key in Settings.",
+    "latestVersionCode":  21,
+    "minSupportedVersionCode":  21,
+    "versionName":  "1.5.0",
+    "apkUrl":  "https://github.com/Hoba1150/raneem-updates/releases/download/v1.5.0-b21/raneem-v1.5.0-b21.apk",
+    "releaseNotesAr":  "تحديث Raneem v1.5.0 (بناء 21):\n• إصلاح جذري لتقطيع ولاج البلوتوث وAirPods (حل قص callbacks أكبر من 4096 frame + PerformanceMode::None + 120ms buffer).\n• تسريع تحميل التحديثات (6 اتصالات متوازية Byte-Range + احتياطي تلقائي).\n• لوجو R جديد احترافي بأسلوب Nano Banana + علامة RANEEM في شاشة شغال دلوقتي.\n• 4 ثيمات جديدة (أورورا ليلية، استوديو دافئ، روز OLED، نور زمردي) + خلفيات فنية.\n• 3 أشكال للقوائم (زجاجي / بسيط / مضغوط) من الإعدادات.\n• إصلاح قص عنوان «الصوت» ليكون واضح بالكامل.",
+    "releaseNotesEn":  "Raneem v1.5.0 (build 21):\n- Root-cause Bluetooth/AirPods chop \u0026 lag fix (chunked \u003e4096 frame loop + PerformanceMode::None + 120ms buffer).\n- 6x parallel byte-range APK updater with automatic single-stream fallback.\n- New Nano Banana liquid-glass R logo + RANEEM brand badge in Now Playing.\n- 4 themes (Aurora, Studio, Rose OLED, Emerald) with optional artistic backdrops.\n- 3 list styles (Glass, Minimal, Compact) in Settings.\n- Fixed Sound screen header truncation.",
     "force":  true,
-    "sha256":  "7fbcc2f3af2a78e5958f6a7f13bd7f418e299310b43eb0bcaad27ada8b4edb03",
-    "fileSizeBytes":  29179012
+    "sha256":  "5dee8f42c4de55415de47f42b488c743f85b112a02a452f1d5c4a704ce52ee07",
+    "fileSizeBytes":  29409602
 }
