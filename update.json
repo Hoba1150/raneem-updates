@@ -1,0 +1,10 @@
+{
+    "latestVersionCode":  16,
+    "minSupportedVersionCode":  16,
+    "versionName":  "1.3.0",
+    "apkUrl":  "https://github.com/Hoba1150/raneem-updates/releases/download/v1.3.0-b16/raneem-v1.3.0-b16.apk",
+    "releaseNotesAr":  "ثيم iPhone Dark Glass الجديد (Coral-Rose + Mint) + إصلاح التقطيع الجذري (بافر 160ms وإلغاء تعليق الـ RT) + EQ واحد موحّد 10 سطور ±20 dB + إصلاح وتطوير Mix + بحث كلمات متزامنة من LRCLIB مع خيار Gemini AI.",
+    "releaseNotesEn":  "New iPhone Dark Glass music theme (Coral-Rose \u0026 Mint), fixed audio stuttering (160ms buffer, RT-safe ring), unified 10-band ±20 dB EQ, fixed Mix engine, online LRCLIB synced lyrics with optional Gemini AI fallback.",
+    "force":  true,
+    "sha256":  "cecec629d6ced5a80adf8614b9cfae090de9d45d6f928b3953368a1cd3fb570b"
+}
