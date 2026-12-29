@@ -1,11 +1,11 @@
 {
-    "latestVersionCode":  21,
-    "minSupportedVersionCode":  21,
-    "versionName":  "1.5.0",
-    "apkUrl":  "https://github.com/Hoba1150/raneem-updates/releases/download/v1.5.0-b21/raneem-v1.5.0-b21.apk",
-    "releaseNotesAr":  "تحديث Raneem v1.5.0 (بناء 21):\n• إصلاح جذري لتقطيع ولاج البلوتوث وAirPods (حل قص callbacks أكبر من 4096 frame + PerformanceMode::None + 120ms buffer).\n• تسريع تحميل التحديثات (6 اتصالات متوازية Byte-Range + احتياطي تلقائي).\n• لوجو R جديد احترافي بأسلوب Nano Banana + علامة RANEEM في شاشة شغال دلوقتي.\n• 4 ثيمات جديدة (أورورا ليلية، استوديو دافئ، روز OLED، نور زمردي) + خلفيات فنية.\n• 3 أشكال للقوائم (زجاجي / بسيط / مضغوط) من الإعدادات.\n• إصلاح قص عنوان «الصوت» ليكون واضح بالكامل.",
-    "releaseNotesEn":  "Raneem v1.5.0 (build 21):\n- Root-cause Bluetooth/AirPods chop \u0026 lag fix (chunked \u003e4096 frame loop + PerformanceMode::None + 120ms buffer).\n- 6x parallel byte-range APK updater with automatic single-stream fallback.\n- New Nano Banana liquid-glass R logo + RANEEM brand badge in Now Playing.\n- 4 themes (Aurora, Studio, Rose OLED, Emerald) with optional artistic backdrops.\n- 3 list styles (Glass, Minimal, Compact) in Settings.\n- Fixed Sound screen header truncation.",
+    "latestVersionCode":  23,
+    "minSupportedVersionCode":  23,
+    "versionName":  "1.6.0",
+    "apkUrl":  "https://github.com/Hoba1150/raneem-updates/releases/download/v1.6.0-b23/raneem-v1.6.0-b23.apk",
+    "releaseNotesAr":  "تحديث Raneem v1.6.0 (بناء 23):\n• إصلاح جذري لبحث الكلمات (فصل ذكي بين المغني والأغنية + تنظيف التشكيل والكلمات الدعائية + خانة بحث يدوي + مهلة 14 ثانية).\n• إصلاح مفتاح Gemini AI (علامة «محفوظ ✓» + زرار «اختبار» + عرض السبب الحقيقي لأي خطأ + دعم gemini-2.0-flash احتياطي).\n• أنيميشن سلس للتبويبات والـ MiniPlayer وتغيير غلاف وعنوان الأغنية (أسلوب Apple Music).\n• فتح شاشة «شغال دلوقتي» مباشرة عند الضغط على إشعار الخلفية أو شاشة القفل، واستمرار التشغيل في الخلفية بأمان.\n• يشمل كل تحسينات v1.5.0 (إصلاح البلوتوث + تحميل متوازي 6× + لوجو R + 4 ثيمات + 3 أشكال قوائم + عنوان «الصوت»).",
+    "releaseNotesEn":  "Raneem v1.6.0 (build 23):\n- Fixed lyrics search (Artist - Title split, Arabic diacritic cleanup, manual query box, 14s timeout).\n- Fixed Gemini AI settings (Saved badge, Test Key button, exact error reporting, model fallback).\n- Smooth Apple-style animations for tabs, tab bar, MiniPlayer, and track transitions.\n- Notification/lock-screen tap deep-links straight to Now Playing; safer background playback.\n- Includes all v1.5.0 improvements (BT chop fix, 6x parallel updater, Nano Banana R logo, 4 themes, 3 list styles).",
     "force":  true,
-    "sha256":  "5dee8f42c4de55415de47f42b488c743f85b112a02a452f1d5c4a704ce52ee07",
+    "sha256":  "319923bd362412962c518ec36d59fd2273e2dafbeabcc949613992c1ce2b033d",
     "fileSizeBytes":  29409602
 }
