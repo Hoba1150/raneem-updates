@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 26,
-  "minSupportedVersionCode": 26,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/Hoba1150/raneem-updates/releases/download/v1.7.0-b26/raneem-v1.7.0-b26.apk",
-  "releaseNotesAr": "تحديث Raneem 1.7.0 (بناء 26): Fix RepeatMode alias and albumArtUri smart cast in NowPlayingScreen",
-  "releaseNotesEn": "Raneem 1.7.0 (build 26): Fix RepeatMode alias and albumArtUri smart cast in NowPlayingScreen",
+  "latestVersionCode": 28,
+  "minSupportedVersionCode": 28,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/Hoba1150/raneem-updates/releases/download/v1.8.0-b28/raneem-v1.8.0-b28.apk",
+  "releaseNotesAr": "تحديث Raneem 1.8.0 (بناء 28): v1.8.0: Dynamic MP3 color across all NowPlaying controls, centered RANEEM + lower NowPlaying label, inline synced lyrics swap in artwork slot, slower silky close, clean collapsible iOS Settings + fix invisible black text (bodySmall/labelLarge), live Gemini model auto-discovery",
+  "releaseNotesEn": "Raneem 1.8.0 (build 28): v1.8.0: Dynamic MP3 color across all NowPlaying controls, centered RANEEM + lower NowPlaying label, inline synced lyrics swap in artwork slot, slower silky close, clean collapsible iOS Settings + fix invisible black text (bodySmall/labelLarge), live Gemini model auto-discovery",
   "force": true,
-  "sha256": "0e681b06c3f5399479859219581e76c27eb673be5e84dd4ebc33ee7facc5362b",
-  "fileSizeBytes": 30296640
+  "sha256": "f25986f1139ec521f3bb844812792ab5ea8a8668f0aca2cd1d12a4111b59918b",
+  "fileSizeBytes": 30313024
 }
